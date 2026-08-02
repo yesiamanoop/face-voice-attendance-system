@@ -1,6 +1,0 @@
-# Files and folders to ignore
-__pycache__/
-*.pyc
-env/
-.env
-*.ipynb_checkpoints/
